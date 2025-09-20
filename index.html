@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career & Education Advisor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+
+    <!-- Registration Section -->
+    <div id="registerSection">
+        <h2>Register</h2>
+        <form id="registerForm">
+            <input type="text" id="regName" placeholder="Full Name" required>
+            <input type="email" id="regEmail" placeholder="Email" required>
+            <input type="password" id="regPassword" placeholder="Password" required>
+            <input type="number" id="regAge" placeholder="Age" required>
+            <select id="regClass" required>
+                <option value="">Select Class</option>
+                <option value="10">Class 10</option>
+                <option value="12">Class 12</option>
+            </select>
+            <button type="submit">Register</button>
+        </form>
+        <p>Already have an account? <span id="showLogin" class="link">Login here</span></p>
+    </div>
+
+    <!-- Login Section -->
+    <div id="loginSection" class="hidden">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <input type="email" id="loginEmail" placeholder="Email" required>
+            <input type="password" id="loginPassword" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+        <p>Don't have an account? <span id="showRegister" class="link">Register here</span></p>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboardSection" class="hidden">
+        <h1>One-Stop Career & Education Advisor</h1>
+        <p>Welcome <span id="userName"></span>! Discover your career path:</p>
+
+        <!-- Advisor Form -->
+        <section class="assessment-section">
+            <h2>Interest & Skill Quiz</h2>
+            <form id="advisor-form">
+
+                <div class="form-group">
+                    <label>Choose Your Interests:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="interests" value="Technology"> Technology</label>
+                        <label><input type="checkbox" name="interests" value="Art"> Art</label>
+                        <label><input type="checkbox" name="interests" value="Finance"> Finance</label>
+                        <label><input type="checkbox" name="interests" value="Communication"> Communication</label>
+                        <label><input type="checkbox" name="interests" value="Science"> Science</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Choose Your Skills:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="skills" value="Python"> Python</label>
+                        <label><input type="checkbox" name="skills" value="Design"> Design</label>
+                        <label><input type="checkbox" name="skills" value="Accounting"> Accounting</label>
+                        <label><input type="checkbox" name="skills" value="Writing"> Writing</label>
+                        <label><input type="checkbox" name="skills" value="Math"> Math</label>
+                    </div>
+                </div>
+
+                <button type="submit">Get Recommendations</button>
+            </form>
+        </section>
+
+        <!-- Recommendations -->
+        <section id="recommendations" class="hidden">
+            <h2>Recommended Career Paths:</h2>
+            <ul id="recommendationList"></ul>
+        </section>
+
+        <!-- Colleges -->
+        <section id="colleges">
+            <h2>Nearby Government Colleges</h2>
+            <ul id="collegeList">
+                <li>Govt Degree College A, Srinagar</li>
+                <li>Govt Degree College B, Jammu</li>
+                <li>Govt Degree College C, Anantnag</li>
+            </ul>
+        </section>
+
+        <!-- Timeline -->
+        <section id="timeline">
+            <h2>Admission & Scholarship Timeline</h2>
+            <ul>
+                <li>Admissions Open: 1st June 2025</li>
+                <li>Scholarship Application: 15th June 2025</li>
+                <li>Entrance Tests: 1st July 2025</li>
+                <li>Class Starts: 1st August 2025</li>
+            </ul>
+        </section>
+
+        <button id="logoutBtn">Logout</button>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
